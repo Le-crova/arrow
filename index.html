@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Arrow — Guia Completo para Fãs</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#071426; --card:#0f2a44; --accent:#2dbd8a; --muted:#9fb3c8; --glass:rgba(255,255,255,0.03);
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial; margin:0; background:linear-gradient(180deg,var(--bg),#031827 140%); color:#e6f0f6; -webkit-font-smoothing:antialiased}
+    header{padding:48px 6%; display:flex; gap:28px; align-items:center}
+    .logo{display:flex;gap:18px;align-items:center}
+    .logo .icon{width:78px;height:78px;border-radius:14px;background:linear-gradient(135deg,#0b3b2b,#0d6b5a);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 30px rgba(0,0,0,0.6)}
+    .logo svg{width:46px;height:46px;filter:drop-shadow(0 6px 18px rgba(0,0,0,0.6))}
+    h1{font-size:28px;margin:0}
+    p.lead{margin:4px 0 0;color:var(--muted)}
+
+    /* Hero */
+    .hero{padding:24px 6%;display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:start}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);border-radius:14px;padding:22px;box-shadow:0 10px 30px rgba(2,8,23,0.7);border:1px solid rgba(255,255,255,0.03)}
+    .summary{line-height:1.55}
+    .meta{display:flex;gap:12px;margin-top:14px;flex-wrap:wrap}
+    .meta .pill{background:var(--glass);padding:8px 12px;border-radius:999px;font-weight:600;color:var(--muted);font-size:13px}
+
+    /* right */
+    .poster{height:520px;border-radius:12px;overflow:hidden;background:linear-gradient(180deg,#061b2a,#0a2b3f);display:flex;align-items:end;padding:18px}
+    .poster .title{font-weight:800;font-size:20px}
+    .poster .sub{color:var(--muted);font-size:13px}
+
+    /* Grid */
+    main{padding:28px 6%;display:grid;grid-template-columns:1fr 380px;gap:26px}
+
+    /* Sections */
+    section h2{margin:0 0 12px;font-size:18px}
+    .accordion{border-radius:10px;overflow:hidden}
+    .season{border-bottom:1px solid rgba(255,255,255,0.03);padding:12px 0}
+    .season:last-child{border-bottom:0}
+    .season .title{display:flex;justify-content:space-between;align-items:center;cursor:pointer}
+    .season .meta{font-size:13px;color:var(--muted)}
+    .season .content{max-height:0;overflow:hidden;transition:max-height .32s ease}
+    .season.open .content{max-height:1200px;padding-top:12px}
+
+    .grid-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .char{display:flex;gap:12px;align-items:center}
+    .avatar{width:64px;height:64px;background:linear-gradient(135deg,#111827,#0b3b2b);border-radius:10px;flex-shrink:0;display:flex;align-items:center;justify-content:center}
+    .small{font-size:13px;color:var(--muted)}
+
+    /* timeline */
+    .timeline{background:linear-gradient(180deg,rgba(255,255,255,0.01),transparent);padding:12px;border-radius:12px}
+    .event{display:flex;gap:12px;padding:12px 0;border-bottom:1px dashed rgba(255,255,255,0.03)}
+    .event:last-child{border-bottom:0}
+    .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);flex-shrink:0}
+
+    /* extras */
+    .trivia{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .cta{display:flex;gap:10px;align-items:center;margin-top:12px}
+    .btn{background:linear-gradient(90deg,var(--accent),#18a07f);color:#021014;padding:10px 14px;border-radius:10px;font-weight:700;border:0;cursor:pointer}
+
+    footer{padding:24px 6%;color:var(--muted);font-size:13px}
+
+    /* responsiveness */
+    @media (max-width:980px){.hero{grid-template-columns:1fr} main{grid-template-columns:1fr} .poster{height:340px}}
+    @media (max-width:520px){.grid-cards{grid-template-columns:1fr} .poster{height:260px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <div class="icon" aria-hidden>
+        <!-- stylized arrow -->
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14" stroke="#CFFFE6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 5l7 7-7 7" stroke="#9EF2CF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div>
+        <h1>Arrow — Guia Completo</h1>
+        <p class="lead">Resumo extenso e organizado — temporadas, personagens, eventos-chave e curiosidades para fãs.</p>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="card summary">
+      <h2>Resumo geral</h2>
+      <p>Arrow acompanha Oliver Queen — bilionário, playboy e herdeiro — que retorna a Starling City após cinco anos preso em ilhas remotas. Ao voltar, ele assume a identidade do arqueiro vigilante conhecido como "Arrow" (e depois "Green Arrow") para enfrentar corrupção, crime organizado e inimigos pessoais, enquanto reconstrói relações com sua família e aliados. A série explora vingança, redenção, identidade e consequências das escolhas, passando por alienações pessoais, linhas do tempo alternativas e grandes eventos que conectam o universo Arrowverse.</p>
+
+      <div class="meta">
+        <span class="pill">Gênero: Ação / Drama / Super-herói</span>
+        <span class="pill">Criador: Greg Berlanti, Marc Guggenheim</span>
+        <span class="pill">Temporadas: 8</span>
+        <span class="pill">Duração: 2012–2020</span>
+      </div>
+
+      <h2 style="margin-top:16px">O arco central</h2>
+      <p class="small">A jornada de Oliver vai de vingança (caçar nomes de sua lista) para proteção de sua cidade e formação de uma equipe. A narrativa passa por perdas profundas, sacrifícios — culminando em eventos que alteram o universo compartilhado (finais de temporadas com grandes reviravoltas) — e, finalmente, em consequências permanentes para o personagem e para o Arrowverse.</p>
+
+      <div class="cta">
+        <button class="btn" onclick="document.getElementById('seasons').scrollIntoView({behavior:'smooth'})">Explorar temporadas</button>
+        <button class="btn" style="background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)" onclick="document.getElementById('timeline').scrollIntoView({behavior:'smooth'})">Linha do tempo</button>
+      </div>
+
+    </div>
+
+    <aside class="card poster">
+      <div>
+        <div class="title">Oliver Queen / Arrow</div>
+        <div class="sub">Protagonista. Complexo. Líder.</div>
+        <p class="small" style="margin-top:14px">Este guia condensa arcos, aliados (Team Arrow), antagonistas primários e as mudanças que atravessaram as 8 temporadas. Contém <strong>spoilers</strong> — leia com cuidado se não terminou a série.</p>
+      </div>
+    </aside>
+  </section>
+
+  <main>
+    <section>
+      <h2 id="seasons">Resumos por temporada (spoilers)</h2>
+      <div class="accordion card" id="accordion">
+
+        <!-- Season 1 -->
+        <div class="season" data-season="1">
+          <div class="title" onclick="toggleSeason(this.parentElement)">
+            <strong>S1 — Origem e Lista de Vingança</strong>
+            <span class="meta">Oliver volta a Starling City; começa a caçar nomes da lista do pai.</span>
+          </div>
+          <div class="content">
+            <p>Oliver chega como um vigilante com um objetivo: eliminar aqueles responsáveis pela decadência de sua cidade e pela queda de sua família. Conhecemos Diggle, Felicity, Laurel e o passado de Oliver nas ilhas. Surgem os conceitos de identidade dupla e o código moral que evolui com o tempo.</p>
+          </div>
+        </div>
+
+        <!-- Season 2 -->
+        <div class="season" data-season="2">
+          <div class="title" onclick="toggleSeason(this.parentElement)">
+            <strong>S2 — Novos inimigos e a Liga</strong>
+            <span class="meta">Ameaça maior, Shado e Mirakuru, assassinato e crescimento do Team Arrow.</span>
+          </div>
+          <div class="content">
+            <p>Introdução de ameaças maiores e reviravoltas psicológicas. A temporada aprofunda traumas de Oliver, e traz a figura de Slade Wilson como antagonista pessoal e vingativo.</p>
+          </div>
+        </div>
+
+        <!-- Season 3 -->
+        <div class="season" data-season="3">
+          <div class="title" onclick="toggleSeason(this.parentElement)">
+            <strong>S3 — Consequências e sacrifícios</strong>
+            <span class="meta">Foco em redenção; fim de arcos, morte e política.</span>
+          </div>
+          <div class="content">
+            <p>A série explora consequências políticas e pessoais, com Oliver lidando com sua identidade pública e os efeitos de suas ações. Arcos de Laurel e Sara ganham relevância, e surgem novas ameaças como Ra's al Ghul.</p>
+          </div>
+        </div>
+
+        <!-- Season 4 -->
+        <div class="season" data-season="4">
+          <div class="title" onclick="toggleSeason(this.parentElement)">
+            <strong>S4 — Magia e aparente recomeço</strong>
+            <span class="meta">Rivalidade mágica, Damien Darhk e ameaças mágicas.</span>
+          </div>
+          <div class="content">
+            <p>Esta temporada incorpora elementos sobrenaturais e tem tom diferente — a cidade enfrenta uma ameaça mística com Damien Darhk. Arcos pessoais e sacrifícios acompanham o desejo de recomeço de Oliver.</p>
+          </div>
+        </div>
+
+        <!-- Season 5 -->
+        <div class="season" data-season="5">
+          <div class="title" onclick="toggleSeason(this.parentElement)">
+            <strong>S5 — Legado e treinamento</strong>
+            <span class="meta">Treinamento de novos vigilantes; questões de liderança e legado.</span>
+          </div>
+          <div class="content">
+            <p>Oliver tenta se tornar um símbolo e treina novos membros do Team Arrow. Surge Prometheus como antagonista que testa seu passado, forçando Oliver a confrontar antigos erros.</p>
+          </div>
+        </div>
+
+        <!-- Season 6 -->
+        <div class="season" data-season="6">
+          <div class="title" onclick="toggleSeason(this.parentElement)">
+            <strong>S6 — Queda e reconstrução</strong>
+            <span class="meta">Perdas, política e ameaças internas.</span>
+          </div>
+          <div class="content">
+            <p>Conflitos internos, desafios ao status quo e a exploração dos efeitos das escolhas de Oliver. A equipe sofre abalos, e a cidade muda de rosto.</p>
+          </div>
+        </div>
+
+        <!-- Season 7 -->
+        <div class="season" data-season="7">
+          <div class="title" onclick="toggleSeason(this.parentElement)">
+            <strong>S7 — Guerra de gangues e legado</strong>
+            <span class="meta">Nova organização criminosa e guerra urbana.</span>
+          </div>
+          <div class="content">
+            <p>Foco em novas organizações criminosas, espionagem e luta pelo controle da cidade. Oliver enfrenta ameaças que testam seus métodos e sua visão de justiça.</p>
+          </div>
+        </div>
+
+        <!-- Season 8 -->
+        <div class="season open" data-season="8">
+          <div class="title" onclick="toggleSeason(this.parentElement)">
+            <strong>S8 — Conclusão épica</strong>
+            <span class="meta">Finais, sacrifícios e eventos que impactam o Arrowverse.</span>
+          </div>
+          <div class="content">
+            <p>Ultima temporada serve como conclusão: lutas definitivas, escolhas finais e participação em eventos maiores do Arrowverse. O desfecho de Oliver tem repercussões profundas e encerra um capítulo do universo compartilhado.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <h2 style="margin-top:18px">Guia rápido — arcos e eventos-chave</h2>
+      <ul class="small" style="line-height:1.7">
+        <li>Lista de Vingança (temporada 1) — ponto de partida moral.</li>
+        <li>Slade Wilson / Exército Mirakuru — retorno dramático e perda.</li>
+        <li>Introdução do Team Arrow (Diggle, Felicity, Roy, entre outros).</li>
+        <li>Ra's al Ghul e as Ligas — elementos místicos e honra.</li>
+        <li>Crossovers com o Arrowverse (The Flash, Legends, Supergirl).</li>
+        <li>Prometheus — antagonista que confronta o passado de Oliver.</li>
+        <li>Sacrifícios finais que redefinem o papel de Oliver.</li>
+      </ul>
+
+    </section>
+
+    <aside>
+      <div class="card">
+        <h2>Personagens principais</h2>
+        <div class="grid-cards">
+          <div class="char"><div class="avatar">OQ</div><div><strong>Oliver Queen</strong><div class="small">Protagonista — Arrow / Green Arrow</div></div></div>
+          <div class="char"><div class="avatar">F</div><div><strong>Felicity Smoak</strong><div class="small">Cérebro tecnológico e coração do Team</div></div></div>
+          <div class="char"><div class="avatar">D</div><div><strong>John Diggle</strong><div class="small">Parceiro fiel; força moral</div></div></div>
+          <div class="char"><div class="avatar">L</div><div><strong>Laurel Lance</strong><div class="small">Advogada / Canário Negro</div></div></div>
+        </div>
+
+        <h2 style="margin-top:16px">Linha do tempo essencial</h2>
+        <div id="timeline" class="timeline">
+          <div class="event"><div class="dot"></div><div><strong>Retorno de Oliver</strong><div class="small">Ato inicial que define a série.</div></div></div>
+          <div class="event"><div class="dot"></div><div><strong>Ascensão do Team Arrow</strong><div class="small">De vigilantes solitários a equipe coesa.</div></div></div>
+          <div class="event"><div class="dot"></div><div><strong>Prometheus e revelações</strong><div class="small">Segredos do passado expostos.</div></div></div>
+          <div class="event"><div class="dot"></div><div><strong>Eventos finais</strong><div class="small">Conclusão e legado no Arrowverse.</div></div></div>
+        </div>
+
+        <h2 style="margin-top:16px">Curiosidades rápidas</h2>
+        <div class="trivia">
+          <div class="card small">A série ajudou a lançar um universo televisivo compartilhado (Arrowverse).</div>
+          <div class="card small">Muitos personagens ganharam suas próprias séries e crossovers.</div>
+          <div class="card small">O tom e estilo variaram bastante entre temporadas.</div>
+          <div class="card small">Recebeu aclamação e críticas, mas manteve base de fãs dedicada.</div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:14px">
+        <h2>Para maratonar</h2>
+        <p class="small">Sugestão: siga a ordem cronológica de exibição para cruzamentos (especialmente com The Flash e Legends). Caso queira aprofundar arcos, foque em: S1 (origem), S2 (Slade), S4 (Darhk) e S5–S8 (legado).</p>
+        <div style="margin-top:10px" class="small">Ícone: <em>contém spoilers</em></div>
+      </div>
+
+    </aside>
+  </main>
+
+  <section style="padding:0 6% 28px">
+    <div class="card">
+      <h2>Recursos para fãs & análises</h2>
+      <p class="small">Este espaço resume e organiza a jornada de Arrow, ideal para quem ama a série. Você pode usar este arquivo como base para um fã-clube, blog ou página pessoal — sinta-se livre para editar imagens, acrescentar clipes e expandir cada resumo com episódios destacados.</p>
+
+      <h2 style="margin-top:12px">Extras técnicos</h2>
+      <ul class="small">
+        <li>Modelo de página único (HTML/CSS/JS) — fácil de hospedar em GitHub Pages.</li>
+        <li>Interatividade: acordeões para cada temporada, timeline e botões de navegação.</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    Feito com ❤️ para fãs de Arrow — personalize imagens e episódios destacados conforme sua preferência.
+  </footer>
+
+  <script>
+    function toggleSeason(el){
+      el.classList.toggle('open');
+    }
+    // auto-open season 8
+    document.querySelectorAll('.season').forEach(s=>{
+      s.addEventListener('click',()=>{ /* click handled */ })
+    });
+  </script>
+</body>
+</html>
